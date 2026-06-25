@@ -1,23 +1,67 @@
-# باريس للنظارات - متجر إلكتروني
+# 👓 Paris Optical Store Website
 
-متجر متكامل وحديث لبيع النظارات الفاخرة، يتميز بتصميم عصري ومتجاوب بالكامل مع كافة الأجهزة، يدعم اللغة العربية (RTL) بشكل مثالي ويقدم تجربة مستخدم سلسلة وجذابة.
+A modern and fully responsive e-commerce website for selling premium eyewear, featuring an elegant design and a seamless shopping experience across all devices.
 
-### معلومات المطور
-- **الاسم:** برمجه وتصميم / محمد مجيب بشر
-- **الرقم:** 
-  - 967+ 772062777
-  - 967+ 782807337
-- **اللغات المستخدمة:** 
-  1. HTML
-  2. CSS
-  3. JavaScript
+---
 
-### الصور المستخدمة
-جميع الصور المستخدمة في هذا المشروع مستضافة عبر الإنترنت لضمان الجودة العالية، وتشمل الروابط التالية:
-1. صورة الغلاف (البانر): `https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1600&q=80`
-2. نظارة شمسية كلاسيكية: `https://images.unsplash.com/photo-1572635196237-14b3f281501f?auto=format&fit=crop&w=800&q=80`
-3. نظارة طبية أنيقة: `https://images.unsplash.com/photo-1591076482161-42ce6da69f67?auto=format&fit=crop&w=800&q=80`
-4. نظارة رياضية: `https://images.unsplash.com/photo-1589831377283-33cb1cc6ba5d?auto=format&fit=crop&w=800&q=80`
-5. نظارة عصرية: `https://images.unsplash.com/photo-1625591342273-53531b782b5f?auto=format&fit=crop&w=800&q=80`
-6. نظارة فاخرة ذهبية: `https://images.unsplash.com/photo-1556306535-0f09a536f0bff?auto=format&fit=crop&w=800&q=80`
-7. نظارة دائرية ريترو: `https://images.unsplash.com/photo-1509695507497-903c140c43b0?auto=format&fit=crop&w=800&q=80`
+## 📌 Project Overview
+
+This project is a **Premium Eyewear E-Commerce Website** developed to showcase and sell luxury glasses through a modern, visually appealing, and user-friendly interface. The platform is fully optimized for responsive viewing and provides an engaging shopping experience for customers.
+
+The website aims to:
+
+* Showcase premium eyewear collections professionally
+* Enhance the online shopping experience
+* Provide intuitive product browsing and navigation
+* Support responsive design across all devices
+* Deliver a visually appealing and modern user interface
+
+---
+
+## 💻 Technologies Used
+
+* HTML
+* CSS
+* JavaScript
+
+---
+
+## 🎨 Key Features
+
+* Modern and elegant e-commerce design
+* Fully responsive layout for mobile and desktop devices
+* Smooth and user-friendly navigation
+* Organized product catalog and presentation
+* Optimized performance and fast loading speed
+* RTL (Right-to-Left) language support
+* Professional product showcase experience
+
+---
+
+## 👓 Product Categories
+
+* Classic Sunglasses
+* Prescription Glasses
+* Sports Eyewear
+* Fashion Eyewear
+* Luxury Eyewear Collections
+* Retro & Vintage Glasses
+
+---
+
+## 👨‍💻 Design & Development
+
+**Mohammed Mujeeb Bishr**
+
+---
+
+## 📞 Contact Information
+
+* +967 772062777
+* +967 782807337
+
+---
+
+## 🚀 Notes
+
+Double-click the **index.html** file to run the project locally.
